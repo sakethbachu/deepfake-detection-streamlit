@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Local datasets / training outputs (too large for git)
+deepfake_dataset/
+outputs/
+outputs_convnext/
+
+# Local model cache (downloaded at runtime for deployments)
+.cache/
